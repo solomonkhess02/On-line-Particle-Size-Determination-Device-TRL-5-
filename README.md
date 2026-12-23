@@ -6,7 +6,7 @@ This is the B.Tech + M.Tech Dual Degree thesis project of Solomon Khess at the S
 
 **[Read the full thesis (PDF)](MTP_Thesis_SolomonKhess.pdf)**
 
-![Particle Size Analyzer v3.2 showing the filtered mask, labeled particles, boundaries and size histogram](docs/images/gui-results-tab.png)
+![Particle Size Analyzer v3.2 showing the filtered mask, labeled particles, boundaries and size histogram](https://raw.githubusercontent.com/solomonkhess02/On-line-Particle-Size-Determination-Device-TRL-5-/42fb05d0558f1a9ffd5d084fcf2f6ecf53a80055/docs/images/gui-results-tab.png)
 
 *The Phase II desktop application. This screenshot is from a separate run, so its numbers differ slightly from the results table below.*
 
@@ -51,7 +51,10 @@ The constant was set with a 25 mm reference circle and checked against 50 mm and
 
 ## Experimental setup
 
-<img src="docs/images/experimental-setup.jpg" alt="Camera on a tripod above a treadmill conveyor carrying crushed aggregate" width="380">
+| Conveyor rig | Global shutter camera | Calibration target |
+|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/solomonkhess02/On-line-Particle-Size-Determination-Device-TRL-5-/42fb05d0558f1a9ffd5d084fcf2f6ecf53a80055/docs/images/experimental-setup.jpg" alt="Camera on a tripod above a treadmill conveyor carrying crushed aggregate" width="260"> | <img src="https://raw.githubusercontent.com/solomonkhess02/On-line-Particle-Size-Determination-Device-TRL-5-/42fb05d0558f1a9ffd5d084fcf2f6ecf53a80055/docs/images/camera.jpg" alt="Close-up of the SVPRO global shutter camera and its lens" width="260"> | <img src="https://raw.githubusercontent.com/solomonkhess02/On-line-Particle-Size-Determination-Device-TRL-5-/42fb05d0558f1a9ffd5d084fcf2f6ecf53a80055/docs/images/calibration.jpg" alt="Printed card with three white circles lying on the belt under the camera" width="260"> |
+| Aggregate on the belt under the camera | SVPRO camera used in Phase II | 25, 50 and 100 mm reference circles |
 
 | Component | Details |
 |---|---|
@@ -76,13 +79,13 @@ Percentiles are by particle count, and Span = (d90 − d10) / d50.
 
 The aggregate shows the largest change. Phase I counted particles cut off at the frame edge and split some large particles into pieces, which pulled d50 down to 14.69 mm. Phase II gives 27.27 mm, which fits the 20 to 35 mm size of most particles seen in the image.
 
-**Construction aggregate, Phase II**
+### Construction aggregate, Phase II
 
-![Aggregate analysis: original image, filtered mask, labeled particles and size histogram](docs/images/aggregate-phase2.jpg)
+![Phase II aggregate analysis with solid particle shapes and no edge particles](https://raw.githubusercontent.com/solomonkhess02/On-line-Particle-Size-Determination-Device-TRL-5-/42fb05d0558f1a9ffd5d084fcf2f6ecf53a80055/docs/images/aggregate-phase2.jpg)
 
-**Iron ore, Phase II**
+### Iron ore, Phase II
 
-![Iron ore analysis: original image, filtered mask, labeled particles and size histogram](docs/images/iron-ore-phase2.jpg)
+![Iron ore analysis: original image, filtered mask, labeled particles and size histogram](https://raw.githubusercontent.com/solomonkhess02/On-line-Particle-Size-Determination-Device-TRL-5-/42fb05d0558f1a9ffd5d084fcf2f6ecf53a80055/docs/images/iron-ore-phase2.jpg)
 
 ## Limitations
 
@@ -107,7 +110,6 @@ The thesis places the system at **TRL 4**, building on earlier TRL 3 work at IIT
 | Path | Contents |
 |---|---|
 | [`MTP_Thesis_SolomonKhess.pdf`](MTP_Thesis_SolomonKhess.pdf) | Full thesis, 74 pages |
-| `docs/images/` | Figures from the thesis used in this README |
 
 The application source code is not in this repository. Key MATLAB and Python excerpts are in Appendices A and B of the thesis.
 
